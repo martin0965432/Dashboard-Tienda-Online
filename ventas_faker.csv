@@ -1,0 +1,1001 @@
+Fecha,Categoria,Venta,Cliente_Nuevo,Satisfaccion,Metodo_Pago,Ciudad
+2024-12-22,Hogar,1252.99,1,4,Tarjeta de crédito,Cancún
+2025-02-19,Hogar,530.52,0,1,PayPal,Guadalajara
+2025-02-04,Electrónica,1950.83,1,3,Efectivo,Mérida
+2024-12-01,Juguetes,336.55,0,2,Tarjeta de débito,Cancún
+2025-02-01,Hogar,3504.48,1,2,Tarjeta de crédito,Guadalajara
+2025-07-01,Hogar,4403.15,0,5,Tarjeta de crédito,Puebla
+2024-09-07,Electrónica,3568.75,0,2,Tarjeta de débito,Monterrey
+2025-06-03,Electrónica,2465.53,0,1,Efectivo,Mérida
+2024-09-21,Juguetes,4047.33,0,2,Transferencia,Mérida
+2025-02-12,Deportes,3976.64,0,2,PayPal,Mérida
+2024-08-27,Juguetes,288.31,1,3,Efectivo,Puebla
+2025-08-02,Electrónica,2834.55,1,4,PayPal,Cancún
+2024-09-06,Electrónica,4095.22,0,1,Tarjeta de débito,Cancún
+2024-12-31,Ropa,387.04,0,4,PayPal,CDMX
+2025-05-18,Deportes,2852.34,0,5,Tarjeta de débito,Puebla
+2025-01-08,Electrónica,4563.92,1,5,Tarjeta de débito,Mérida
+2025-04-10,Deportes,4899.59,0,2,Tarjeta de débito,Cancún
+2024-09-22,Deportes,3365.42,0,5,Tarjeta de crédito,Puebla
+2025-05-29,Hogar,1935.39,0,3,Transferencia,Mérida
+2024-08-28,Juguetes,512.27,0,4,Tarjeta de crédito,Monterrey
+2025-03-06,Juguetes,4226.32,1,1,Transferencia,Guadalajara
+2025-01-19,Deportes,4014.36,1,5,Efectivo,CDMX
+2025-03-21,Juguetes,2897.7,1,5,Tarjeta de débito,Monterrey
+2024-12-30,Juguetes,3034.79,1,3,Tarjeta de crédito,Mérida
+2025-06-20,Ropa,1210.65,0,2,PayPal,Puebla
+2024-12-06,Juguetes,1030.7,0,5,Tarjeta de débito,CDMX
+2025-07-03,Hogar,4493.01,1,5,Tarjeta de crédito,CDMX
+2024-10-30,Ropa,3733.45,1,1,Efectivo,Puebla
+2025-04-22,Deportes,4127.57,0,1,Tarjeta de crédito,Mérida
+2025-04-18,Ropa,2005.33,1,4,Tarjeta de débito,Guadalajara
+2025-05-15,Deportes,3267.1,1,3,PayPal,Cancún
+2025-02-08,Deportes,2966.3,0,2,Tarjeta de débito,Mérida
+2025-07-17,Electrónica,4106.26,0,2,PayPal,Monterrey
+2025-02-12,Ropa,1746.77,1,3,Tarjeta de crédito,Puebla
+2024-12-23,Deportes,2799.57,0,1,PayPal,Guadalajara
+2025-02-03,Juguetes,1120.89,0,1,Tarjeta de crédito,Puebla
+2025-01-31,Electrónica,3387.25,0,2,Transferencia,Puebla
+2024-12-21,Juguetes,4756.02,1,4,Tarjeta de crédito,Puebla
+2025-06-19,Deportes,2067.37,1,2,Tarjeta de crédito,Guadalajara
+2025-06-07,Electrónica,4814.37,1,1,Transferencia,Cancún
+2025-05-03,Hogar,2924.55,1,4,Transferencia,Mérida
+2024-09-15,Hogar,4264.46,1,1,Tarjeta de crédito,Puebla
+2025-04-26,Ropa,3670.26,0,3,Tarjeta de crédito,Mérida
+2024-08-18,Deportes,1275.67,0,2,Transferencia,Monterrey
+2024-10-04,Juguetes,3570.56,0,5,PayPal,Puebla
+2025-03-27,Hogar,470.15,0,3,Tarjeta de crédito,CDMX
+2025-04-16,Electrónica,3103.44,0,5,Efectivo,Cancún
+2025-06-07,Hogar,2350.64,0,1,Tarjeta de débito,Puebla
+2024-09-23,Juguetes,3663.88,1,2,PayPal,Guadalajara
+2024-10-30,Hogar,165.57,0,2,Transferencia,Puebla
+2025-06-15,Deportes,3021.93,1,5,Tarjeta de crédito,Monterrey
+2025-07-18,Electrónica,1441.42,0,3,PayPal,Monterrey
+2024-11-18,Deportes,3136.51,1,3,Tarjeta de crédito,CDMX
+2024-09-12,Ropa,3007.37,1,1,Tarjeta de débito,Cancún
+2025-02-11,Ropa,3358.62,0,3,Tarjeta de crédito,Monterrey
+2024-09-27,Deportes,3236.8,0,3,Tarjeta de crédito,Mérida
+2025-03-10,Deportes,2517.67,0,2,Tarjeta de débito,Cancún
+2024-09-12,Ropa,3706.45,1,4,Transferencia,Mérida
+2024-12-08,Electrónica,4882.68,1,1,PayPal,CDMX
+2025-02-11,Juguetes,2671.54,0,4,Transferencia,Mérida
+2024-10-20,Electrónica,933.57,1,5,Transferencia,Guadalajara
+2025-06-19,Electrónica,2223.98,1,5,Efectivo,Monterrey
+2025-04-11,Electrónica,202.6,0,4,Transferencia,Guadalajara
+2024-11-03,Ropa,3284.36,0,1,PayPal,CDMX
+2025-07-20,Juguetes,1182.28,1,1,Tarjeta de débito,Mérida
+2025-07-22,Juguetes,3188.83,0,4,Efectivo,Puebla
+2025-06-17,Hogar,1764.13,1,3,Transferencia,Mérida
+2025-04-13,Juguetes,4625.08,1,2,Transferencia,CDMX
+2025-06-05,Deportes,2983.59,1,1,Tarjeta de débito,Monterrey
+2025-04-26,Hogar,4029.21,1,3,Tarjeta de débito,Puebla
+2024-09-20,Electrónica,3174.0,0,4,Tarjeta de crédito,Cancún
+2025-08-05,Electrónica,4140.24,0,5,Tarjeta de débito,Monterrey
+2025-02-15,Juguetes,3704.31,0,1,Tarjeta de débito,Mérida
+2024-08-30,Ropa,4578.96,1,3,PayPal,Monterrey
+2024-11-03,Electrónica,3617.43,0,1,Tarjeta de crédito,CDMX
+2025-03-27,Electrónica,1694.15,1,5,Tarjeta de crédito,Monterrey
+2025-07-10,Electrónica,4453.02,0,4,Tarjeta de débito,Puebla
+2024-12-16,Electrónica,438.42,1,4,PayPal,CDMX
+2025-07-25,Hogar,318.88,0,3,Efectivo,Cancún
+2024-10-07,Juguetes,4629.58,1,1,Transferencia,Monterrey
+2025-01-16,Ropa,690.55,1,2,PayPal,Monterrey
+2024-11-18,Deportes,3772.4,0,2,Tarjeta de crédito,Puebla
+2025-04-21,Juguetes,3361.75,1,5,PayPal,CDMX
+2025-05-09,Ropa,3143.99,0,3,Tarjeta de débito,Cancún
+2024-11-15,Ropa,3448.91,0,3,Tarjeta de crédito,Puebla
+2025-05-19,Ropa,3918.09,1,3,Tarjeta de crédito,CDMX
+2024-09-18,Juguetes,1339.3,1,4,Efectivo,Cancún
+2024-12-30,Hogar,971.38,0,5,Tarjeta de débito,Guadalajara
+2025-07-15,Electrónica,865.12,0,4,Efectivo,Puebla
+2025-04-19,Juguetes,2175.39,1,3,Tarjeta de crédito,Mérida
+2025-07-29,Deportes,4370.35,1,1,Efectivo,Monterrey
+2024-10-01,Deportes,818.5,1,5,PayPal,Puebla
+2025-01-10,Hogar,3034.23,0,5,Tarjeta de débito,CDMX
+2025-06-13,Deportes,113.01,1,5,Tarjeta de crédito,Monterrey
+2025-02-07,Deportes,720.28,1,2,Transferencia,Mérida
+2025-08-15,Deportes,3258.83,0,1,Tarjeta de débito,Guadalajara
+2025-01-15,Deportes,1645.98,0,3,Tarjeta de débito,CDMX
+2024-10-13,Ropa,4411.51,0,4,PayPal,CDMX
+2024-10-02,Juguetes,2161.92,1,4,PayPal,Puebla
+2025-04-13,Juguetes,3959.68,1,5,Efectivo,Guadalajara
+2024-10-18,Ropa,2565.09,1,1,Tarjeta de débito,Cancún
+2024-11-18,Hogar,732.49,1,2,Tarjeta de crédito,CDMX
+2024-12-19,Hogar,1266.5,1,5,Tarjeta de crédito,Guadalajara
+2025-02-14,Juguetes,3101.0,0,2,Tarjeta de crédito,Puebla
+2024-12-03,Deportes,3358.67,0,4,Efectivo,Guadalajara
+2024-12-27,Hogar,1810.45,1,4,Transferencia,Guadalajara
+2025-06-28,Juguetes,4324.31,0,4,Transferencia,CDMX
+2024-11-27,Hogar,2377.95,0,1,PayPal,Cancún
+2025-05-11,Deportes,1374.86,0,3,Efectivo,Mérida
+2024-12-21,Juguetes,846.21,1,5,Transferencia,Cancún
+2025-03-22,Deportes,2540.84,1,5,Tarjeta de débito,Mérida
+2025-04-20,Ropa,3651.77,0,2,Efectivo,Puebla
+2025-03-24,Deportes,4644.96,1,4,Tarjeta de débito,Cancún
+2024-10-01,Ropa,189.33,0,4,Efectivo,Monterrey
+2024-12-21,Deportes,639.15,1,1,Tarjeta de crédito,CDMX
+2024-12-05,Deportes,4935.94,1,2,Tarjeta de crédito,CDMX
+2024-11-01,Deportes,4835.79,1,1,PayPal,Mérida
+2025-06-24,Hogar,2073.25,1,3,PayPal,Monterrey
+2024-12-10,Hogar,570.97,0,4,PayPal,Cancún
+2024-08-20,Hogar,2161.92,0,4,Efectivo,Puebla
+2024-11-20,Electrónica,1057.34,0,3,Efectivo,Guadalajara
+2024-11-01,Juguetes,2492.79,1,1,Tarjeta de débito,Cancún
+2025-03-08,Ropa,1129.28,0,1,PayPal,CDMX
+2024-10-31,Deportes,4505.82,1,5,Tarjeta de débito,CDMX
+2024-08-19,Ropa,3693.77,1,2,Tarjeta de crédito,Cancún
+2025-02-09,Deportes,3244.66,1,2,Efectivo,Cancún
+2024-11-10,Juguetes,3722.29,0,1,PayPal,Puebla
+2025-05-18,Ropa,1336.64,0,2,Tarjeta de crédito,Cancún
+2025-01-23,Deportes,2190.63,0,1,Tarjeta de débito,Guadalajara
+2025-08-11,Hogar,574.52,0,1,Tarjeta de crédito,Monterrey
+2025-04-29,Hogar,2930.94,1,5,Transferencia,Puebla
+2025-03-25,Deportes,781.59,0,4,Transferencia,Puebla
+2025-06-28,Juguetes,2468.6,0,4,Transferencia,Cancún
+2024-09-26,Ropa,4114.03,0,3,Tarjeta de crédito,Puebla
+2025-05-04,Deportes,2685.24,0,1,Efectivo,CDMX
+2024-09-28,Deportes,2155.18,0,4,Efectivo,Guadalajara
+2025-07-13,Juguetes,2595.48,0,1,PayPal,Guadalajara
+2025-04-28,Electrónica,2656.76,0,1,Efectivo,Cancún
+2025-01-28,Deportes,408.76,0,1,Tarjeta de crédito,CDMX
+2025-01-11,Juguetes,2818.2,0,3,Efectivo,Cancún
+2025-07-05,Electrónica,468.67,1,1,PayPal,Mérida
+2024-11-13,Ropa,4188.18,1,3,Tarjeta de débito,Monterrey
+2024-12-19,Ropa,4271.98,0,4,Tarjeta de débito,Puebla
+2025-06-29,Juguetes,4703.28,1,5,PayPal,Cancún
+2025-08-15,Hogar,1863.01,0,2,PayPal,Mérida
+2024-10-29,Deportes,4150.69,0,2,PayPal,Monterrey
+2024-11-07,Deportes,765.52,0,1,Tarjeta de crédito,Mérida
+2024-11-16,Deportes,4601.45,1,3,Efectivo,CDMX
+2025-08-05,Deportes,2522.2,0,4,Efectivo,Guadalajara
+2025-01-12,Deportes,185.7,1,1,PayPal,Puebla
+2024-11-21,Hogar,3962.86,1,3,Tarjeta de débito,Monterrey
+2025-04-13,Hogar,1572.1,1,4,Tarjeta de débito,CDMX
+2025-06-11,Ropa,3757.21,1,3,PayPal,Monterrey
+2025-06-25,Deportes,1281.34,1,4,PayPal,Mérida
+2025-04-22,Ropa,4481.91,1,5,Tarjeta de débito,Puebla
+2025-06-26,Hogar,4500.16,1,2,PayPal,Guadalajara
+2025-07-22,Ropa,1704.1,0,4,Tarjeta de crédito,Mérida
+2025-05-26,Hogar,1574.89,0,3,PayPal,Puebla
+2024-10-15,Electrónica,1560.9,0,1,Tarjeta de débito,Guadalajara
+2024-09-09,Juguetes,1870.67,1,3,Tarjeta de crédito,Guadalajara
+2025-06-11,Hogar,4506.59,0,4,Tarjeta de débito,Mérida
+2025-07-31,Deportes,737.29,0,4,Efectivo,Guadalajara
+2025-03-05,Hogar,1735.98,1,4,Efectivo,Cancún
+2025-06-13,Electrónica,4794.21,0,3,Tarjeta de débito,Guadalajara
+2024-12-16,Ropa,965.19,0,1,Efectivo,Guadalajara
+2025-02-24,Ropa,2658.69,1,2,Efectivo,Guadalajara
+2025-05-28,Juguetes,3858.67,1,1,Tarjeta de crédito,CDMX
+2024-09-23,Electrónica,2417.69,0,5,Transferencia,Mérida
+2025-06-10,Juguetes,3954.02,0,3,Tarjeta de débito,Puebla
+2025-01-13,Deportes,2368.37,0,1,Efectivo,Monterrey
+2025-06-09,Hogar,1082.98,0,2,Tarjeta de crédito,Mérida
+2025-04-03,Hogar,3344.87,1,2,Efectivo,Cancún
+2024-10-12,Hogar,2028.04,0,3,Transferencia,Monterrey
+2025-07-13,Hogar,2548.29,0,1,Efectivo,CDMX
+2024-11-04,Ropa,4318.07,1,2,Efectivo,Guadalajara
+2025-03-09,Electrónica,1985.27,1,1,Transferencia,Mérida
+2024-11-04,Hogar,1108.56,1,4,Efectivo,Puebla
+2024-08-31,Hogar,3631.57,1,2,Tarjeta de crédito,Guadalajara
+2024-11-23,Juguetes,4666.05,0,1,Efectivo,Puebla
+2025-06-18,Juguetes,3659.1,1,5,Transferencia,CDMX
+2024-10-06,Ropa,3937.46,1,4,Tarjeta de débito,Cancún
+2025-07-06,Hogar,2436.24,0,5,Tarjeta de débito,Guadalajara
+2025-07-31,Hogar,1075.85,0,2,PayPal,Puebla
+2025-01-04,Electrónica,312.17,0,1,PayPal,Puebla
+2024-09-21,Electrónica,1804.55,1,1,Tarjeta de crédito,Guadalajara
+2025-03-18,Hogar,409.24,1,2,Tarjeta de débito,Cancún
+2024-09-03,Electrónica,2808.28,1,4,Tarjeta de débito,Guadalajara
+2025-01-10,Juguetes,3162.63,0,5,PayPal,Guadalajara
+2025-08-07,Juguetes,536.17,1,2,Efectivo,CDMX
+2024-11-30,Ropa,3426.13,0,2,Efectivo,CDMX
+2024-11-20,Electrónica,614.1,0,4,Transferencia,Puebla
+2024-09-12,Electrónica,3072.91,1,3,Tarjeta de crédito,Mérida
+2025-02-19,Hogar,398.72,1,3,Tarjeta de crédito,Cancún
+2025-01-31,Deportes,4084.78,1,1,Transferencia,CDMX
+2025-02-20,Hogar,2673.4,0,5,Tarjeta de débito,Mérida
+2025-05-21,Ropa,953.79,1,1,Tarjeta de crédito,Cancún
+2025-02-13,Ropa,2420.99,0,4,Transferencia,Mérida
+2024-10-05,Ropa,1653.41,0,5,Transferencia,Mérida
+2024-09-12,Ropa,4006.69,1,2,Efectivo,Mérida
+2025-05-23,Juguetes,4924.47,0,2,Tarjeta de crédito,Guadalajara
+2024-09-03,Ropa,4092.53,1,1,Efectivo,Mérida
+2024-09-20,Deportes,1222.7,1,2,Tarjeta de débito,CDMX
+2025-01-18,Deportes,4902.39,0,4,Tarjeta de débito,Monterrey
+2025-08-02,Deportes,2476.43,1,2,Transferencia,Guadalajara
+2024-09-20,Deportes,1865.97,0,1,Transferencia,Guadalajara
+2025-07-14,Hogar,4374.1,0,3,Efectivo,Guadalajara
+2025-03-05,Ropa,2035.11,0,3,Tarjeta de crédito,Cancún
+2025-08-10,Juguetes,4852.75,1,4,Efectivo,CDMX
+2025-07-13,Electrónica,3689.76,0,2,Efectivo,Guadalajara
+2025-07-24,Hogar,2632.98,0,5,Transferencia,Guadalajara
+2025-05-31,Ropa,3306.11,1,2,Tarjeta de crédito,Cancún
+2025-07-14,Juguetes,4433.8,0,2,Tarjeta de débito,Cancún
+2025-05-25,Ropa,596.08,1,5,Efectivo,Cancún
+2024-10-12,Juguetes,1412.96,1,4,Transferencia,Mérida
+2025-01-11,Electrónica,4000.59,0,3,Efectivo,CDMX
+2025-02-17,Hogar,4359.67,0,4,PayPal,Puebla
+2024-11-08,Electrónica,1681.78,0,4,Tarjeta de débito,Puebla
+2025-05-29,Deportes,3740.73,1,1,Tarjeta de crédito,Cancún
+2025-02-16,Deportes,2007.79,1,3,Tarjeta de débito,Mérida
+2025-07-19,Deportes,4543.86,1,2,Efectivo,Mérida
+2024-12-18,Juguetes,4204.04,1,3,Tarjeta de débito,CDMX
+2025-07-28,Hogar,3991.16,1,4,Tarjeta de débito,Guadalajara
+2024-09-27,Ropa,1309.18,0,2,Transferencia,Cancún
+2024-09-12,Electrónica,3388.79,1,1,Efectivo,Cancún
+2024-12-28,Deportes,2520.57,0,3,PayPal,CDMX
+2024-09-28,Hogar,2274.81,0,3,PayPal,Guadalajara
+2025-06-19,Juguetes,3855.7,0,2,PayPal,Mérida
+2025-02-24,Juguetes,4122.39,0,3,Tarjeta de débito,Puebla
+2024-11-25,Ropa,4463.01,0,5,Efectivo,Monterrey
+2025-06-20,Deportes,4127.03,1,2,Transferencia,Puebla
+2025-04-21,Juguetes,1542.59,1,4,Transferencia,Puebla
+2024-11-08,Ropa,3402.21,0,2,Transferencia,Cancún
+2024-08-22,Ropa,491.95,1,2,PayPal,Monterrey
+2025-04-08,Hogar,401.82,0,3,Tarjeta de crédito,Monterrey
+2024-09-23,Ropa,251.25,0,4,Transferencia,Cancún
+2025-03-23,Electrónica,2928.36,0,5,PayPal,Guadalajara
+2025-02-02,Ropa,1097.51,1,1,Efectivo,Guadalajara
+2025-05-30,Hogar,2284.82,0,1,Tarjeta de débito,Guadalajara
+2024-09-30,Electrónica,3780.94,0,2,Tarjeta de débito,Monterrey
+2025-01-05,Ropa,3456.47,0,5,PayPal,Guadalajara
+2025-05-29,Ropa,1858.49,1,3,Tarjeta de débito,Puebla
+2025-02-01,Ropa,2660.78,0,3,Tarjeta de débito,Mérida
+2024-11-03,Juguetes,4866.84,1,5,Transferencia,Puebla
+2024-09-04,Deportes,2278.87,0,5,Tarjeta de crédito,Monterrey
+2024-12-22,Ropa,3610.8,0,3,Tarjeta de crédito,Cancún
+2025-01-26,Juguetes,4556.34,0,4,Tarjeta de crédito,CDMX
+2024-12-24,Deportes,1779.57,0,5,PayPal,Monterrey
+2025-03-25,Juguetes,4789.39,0,3,Tarjeta de crédito,Cancún
+2025-08-16,Electrónica,1541.34,0,3,Tarjeta de crédito,Monterrey
+2025-01-17,Deportes,1542.39,1,3,Tarjeta de débito,Mérida
+2024-12-27,Deportes,4828.3,1,5,Efectivo,CDMX
+2025-07-05,Electrónica,4545.45,1,5,Transferencia,Puebla
+2024-09-20,Hogar,3011.97,1,5,Efectivo,Guadalajara
+2025-07-05,Ropa,931.89,0,5,Tarjeta de débito,Mérida
+2024-12-12,Juguetes,332.76,1,5,Tarjeta de crédito,Mérida
+2025-01-19,Ropa,4847.28,1,2,Tarjeta de crédito,Guadalajara
+2025-04-29,Electrónica,518.34,0,5,Tarjeta de débito,Mérida
+2025-03-01,Hogar,2257.17,1,4,Tarjeta de débito,Puebla
+2025-07-07,Hogar,2867.07,0,4,Tarjeta de crédito,CDMX
+2025-07-21,Deportes,2849.08,0,1,Tarjeta de débito,Cancún
+2024-12-19,Juguetes,3609.44,0,1,Transferencia,Guadalajara
+2025-01-16,Juguetes,1270.4,0,4,Transferencia,Puebla
+2025-03-13,Electrónica,2122.15,1,1,Transferencia,Monterrey
+2025-02-27,Deportes,3759.49,0,4,Tarjeta de débito,Monterrey
+2025-02-15,Juguetes,2764.36,1,1,Tarjeta de crédito,Monterrey
+2024-08-26,Ropa,3315.26,1,4,Transferencia,Guadalajara
+2025-04-27,Electrónica,1141.6,1,1,Tarjeta de crédito,CDMX
+2025-06-02,Deportes,2500.25,1,4,PayPal,Cancún
+2025-05-31,Deportes,4745.66,0,1,Tarjeta de crédito,Cancún
+2024-09-03,Deportes,862.4,1,4,Tarjeta de crédito,Mérida
+2024-12-04,Juguetes,2410.4,0,1,Tarjeta de crédito,Cancún
+2025-05-11,Electrónica,1951.99,1,4,Tarjeta de crédito,Guadalajara
+2025-07-02,Deportes,2730.74,1,4,Tarjeta de crédito,Guadalajara
+2025-05-02,Juguetes,3287.92,1,1,Tarjeta de crédito,Cancún
+2024-10-20,Hogar,4422.12,1,3,PayPal,Guadalajara
+2024-09-17,Juguetes,397.99,1,2,Tarjeta de crédito,Puebla
+2025-04-13,Hogar,3218.94,0,3,Efectivo,Monterrey
+2024-12-02,Juguetes,3792.51,1,5,PayPal,Puebla
+2025-04-11,Deportes,1588.1,1,3,Tarjeta de débito,Mérida
+2025-08-06,Electrónica,1421.92,1,5,Tarjeta de débito,Puebla
+2025-03-19,Hogar,1201.43,0,5,Efectivo,Mérida
+2025-03-22,Juguetes,3072.72,1,4,Tarjeta de débito,CDMX
+2025-04-25,Juguetes,325.7,0,4,PayPal,Guadalajara
+2024-11-10,Hogar,1009.67,0,1,PayPal,Mérida
+2025-06-04,Ropa,4624.24,1,3,Tarjeta de crédito,Puebla
+2025-01-29,Deportes,415.93,1,2,PayPal,Mérida
+2025-07-06,Hogar,103.11,1,3,PayPal,Monterrey
+2025-07-31,Juguetes,4684.49,0,5,Transferencia,Monterrey
+2025-03-29,Hogar,1411.7,0,1,PayPal,Monterrey
+2024-10-17,Hogar,1056.99,1,5,Tarjeta de débito,CDMX
+2025-01-07,Juguetes,3030.66,0,4,Tarjeta de débito,Guadalajara
+2024-10-30,Electrónica,1020.64,1,5,Tarjeta de crédito,Puebla
+2024-10-27,Ropa,1563.16,0,3,Transferencia,CDMX
+2025-06-04,Deportes,2959.78,1,4,Efectivo,Monterrey
+2024-11-07,Ropa,3971.46,1,4,Tarjeta de débito,CDMX
+2024-10-16,Deportes,1859.0,1,2,Efectivo,Cancún
+2025-05-20,Hogar,1000.66,1,3,Efectivo,CDMX
+2024-08-31,Electrónica,2379.63,1,4,Tarjeta de crédito,Monterrey
+2024-12-18,Hogar,4447.23,0,1,Efectivo,Monterrey
+2025-02-03,Deportes,4393.9,1,2,Tarjeta de crédito,Guadalajara
+2025-03-09,Hogar,401.97,0,1,Efectivo,CDMX
+2025-03-03,Electrónica,3478.45,1,1,PayPal,Cancún
+2024-09-22,Ropa,2352.66,1,1,Tarjeta de débito,Cancún
+2025-05-01,Deportes,2521.43,1,5,PayPal,Guadalajara
+2025-03-26,Electrónica,3342.04,1,5,Efectivo,Guadalajara
+2025-01-14,Juguetes,1083.89,1,1,Transferencia,Guadalajara
+2024-10-08,Electrónica,4576.73,0,5,Efectivo,Puebla
+2025-03-31,Hogar,1461.97,0,1,Efectivo,Guadalajara
+2025-01-23,Juguetes,2544.22,1,5,Tarjeta de crédito,Guadalajara
+2024-09-18,Electrónica,202.81,1,5,Tarjeta de crédito,Puebla
+2025-01-04,Juguetes,182.73,0,2,PayPal,Monterrey
+2024-09-15,Electrónica,2679.59,1,1,Efectivo,Puebla
+2025-05-04,Hogar,1532.86,1,1,Efectivo,Mérida
+2025-07-01,Deportes,4964.11,1,3,PayPal,Guadalajara
+2024-12-22,Electrónica,735.83,0,5,Efectivo,Cancún
+2024-10-03,Deportes,2031.61,0,5,Transferencia,Mérida
+2025-02-22,Electrónica,2989.57,1,3,PayPal,CDMX
+2024-08-31,Hogar,2326.86,0,3,Efectivo,Cancún
+2024-09-18,Electrónica,3795.43,1,1,Tarjeta de crédito,Cancún
+2024-11-15,Deportes,4707.8,1,5,Tarjeta de crédito,Puebla
+2024-11-15,Hogar,894.66,1,4,Tarjeta de crédito,Monterrey
+2025-02-04,Electrónica,803.81,0,3,Efectivo,Cancún
+2025-02-28,Hogar,191.71,1,3,Efectivo,Puebla
+2025-04-07,Electrónica,3889.22,1,2,Efectivo,Guadalajara
+2024-09-23,Ropa,3071.1,1,1,Transferencia,Mérida
+2025-05-14,Ropa,1330.66,1,5,Tarjeta de crédito,Guadalajara
+2025-06-27,Juguetes,2233.5,0,2,Transferencia,Mérida
+2025-06-21,Juguetes,1304.67,0,4,PayPal,Cancún
+2025-06-19,Juguetes,2633.81,1,1,Transferencia,CDMX
+2025-07-14,Hogar,2057.92,0,5,Efectivo,CDMX
+2025-01-28,Ropa,3452.13,0,5,Transferencia,Monterrey
+2025-07-01,Deportes,3031.3,1,1,Tarjeta de débito,Guadalajara
+2025-01-31,Deportes,1513.93,1,4,Transferencia,Monterrey
+2025-03-23,Ropa,2187.99,1,4,Efectivo,CDMX
+2025-08-02,Hogar,3914.88,1,4,Tarjeta de débito,Monterrey
+2024-11-11,Deportes,1984.8,1,1,Transferencia,Guadalajara
+2025-08-11,Electrónica,3206.06,0,1,Tarjeta de crédito,Mérida
+2024-10-01,Ropa,3111.14,1,2,Efectivo,Guadalajara
+2025-03-05,Juguetes,4033.22,0,3,PayPal,CDMX
+2024-09-19,Hogar,2225.27,1,1,Tarjeta de débito,CDMX
+2025-01-15,Juguetes,800.43,0,4,PayPal,Cancún
+2024-10-19,Electrónica,614.82,1,1,Efectivo,Mérida
+2025-01-29,Ropa,1463.45,0,2,Tarjeta de crédito,Guadalajara
+2025-03-13,Deportes,4973.67,1,4,PayPal,Puebla
+2024-12-18,Ropa,387.67,1,2,PayPal,Guadalajara
+2025-03-14,Electrónica,3470.24,1,2,Tarjeta de crédito,Puebla
+2025-04-18,Deportes,1651.0,1,3,PayPal,Puebla
+2024-11-01,Deportes,4455.39,0,5,PayPal,Cancún
+2025-07-13,Hogar,1849.13,0,2,Tarjeta de crédito,Monterrey
+2025-02-27,Ropa,4601.66,0,5,Efectivo,Cancún
+2024-10-20,Hogar,986.63,0,3,Tarjeta de crédito,Monterrey
+2025-04-04,Hogar,4139.69,1,2,Tarjeta de crédito,Guadalajara
+2025-07-18,Juguetes,4048.45,1,4,Tarjeta de débito,Guadalajara
+2025-03-07,Ropa,1031.43,0,2,Tarjeta de débito,Cancún
+2025-03-15,Deportes,1416.69,0,1,Transferencia,CDMX
+2025-08-10,Ropa,2612.29,0,1,PayPal,CDMX
+2024-09-09,Deportes,4853.65,1,3,Efectivo,Monterrey
+2025-05-29,Hogar,771.43,0,2,Tarjeta de crédito,Mérida
+2024-09-16,Deportes,4992.82,0,3,PayPal,Monterrey
+2025-01-31,Hogar,4010.09,1,3,Transferencia,Cancún
+2025-02-14,Juguetes,769.18,0,2,Transferencia,Puebla
+2025-05-11,Electrónica,3034.61,0,1,Efectivo,CDMX
+2025-02-05,Hogar,1723.54,0,1,Tarjeta de crédito,Guadalajara
+2024-12-13,Hogar,793.96,0,1,Efectivo,Guadalajara
+2024-10-01,Electrónica,3944.01,1,1,PayPal,Mérida
+2025-01-07,Juguetes,1140.44,1,1,Efectivo,Cancún
+2025-08-02,Hogar,2433.99,1,3,Tarjeta de crédito,CDMX
+2025-01-01,Juguetes,4463.93,0,5,Tarjeta de crédito,Cancún
+2024-12-08,Juguetes,1826.42,1,3,Tarjeta de crédito,Puebla
+2025-05-12,Electrónica,3622.34,0,3,Tarjeta de débito,Cancún
+2025-06-27,Deportes,707.44,0,4,Transferencia,Cancún
+2024-10-29,Electrónica,2729.85,0,5,Efectivo,Monterrey
+2024-10-19,Electrónica,4099.68,1,5,PayPal,CDMX
+2024-09-02,Ropa,813.89,0,3,Tarjeta de crédito,Guadalajara
+2025-03-31,Electrónica,2318.67,1,5,Tarjeta de crédito,Cancún
+2025-03-04,Ropa,3719.01,1,3,Tarjeta de crédito,Monterrey
+2024-11-19,Electrónica,4713.83,1,4,PayPal,Puebla
+2025-08-08,Hogar,3460.9,1,2,PayPal,CDMX
+2025-03-12,Deportes,1391.01,1,2,Tarjeta de débito,Puebla
+2025-05-02,Juguetes,1399.3,0,4,PayPal,Guadalajara
+2025-04-04,Hogar,662.87,1,4,Efectivo,Mérida
+2025-01-29,Electrónica,1819.03,0,1,Tarjeta de débito,Puebla
+2025-04-29,Deportes,2539.58,1,1,Transferencia,Monterrey
+2024-10-06,Electrónica,2186.13,1,5,PayPal,Mérida
+2025-07-05,Deportes,4574.37,0,4,Transferencia,Mérida
+2025-08-11,Deportes,2086.29,1,5,PayPal,Guadalajara
+2024-08-27,Electrónica,3989.31,0,5,Transferencia,Puebla
+2025-06-06,Juguetes,637.9,1,5,Tarjeta de débito,CDMX
+2024-09-29,Electrónica,3683.85,1,4,Tarjeta de débito,Puebla
+2025-01-18,Hogar,1649.67,1,2,PayPal,Guadalajara
+2024-12-30,Electrónica,3025.6,0,1,Tarjeta de débito,Mérida
+2025-01-11,Electrónica,2147.93,0,5,Tarjeta de crédito,CDMX
+2025-07-30,Hogar,4325.04,1,3,Efectivo,CDMX
+2025-07-22,Deportes,1534.28,1,1,Efectivo,Cancún
+2025-03-09,Electrónica,1440.89,1,3,Transferencia,Mérida
+2024-12-31,Hogar,2339.96,1,3,PayPal,Mérida
+2024-11-20,Hogar,2624.19,1,4,PayPal,Puebla
+2024-10-20,Juguetes,4321.79,1,1,PayPal,Puebla
+2024-08-18,Electrónica,3531.21,1,1,Efectivo,Guadalajara
+2025-07-15,Electrónica,4828.78,1,5,Efectivo,Puebla
+2025-05-26,Juguetes,3274.89,0,1,Efectivo,Puebla
+2025-06-16,Ropa,2636.27,0,5,Tarjeta de crédito,Puebla
+2025-01-04,Hogar,382.48,0,1,PayPal,CDMX
+2025-06-24,Electrónica,3101.12,1,2,Transferencia,Cancún
+2024-11-15,Electrónica,4235.4,0,2,PayPal,Monterrey
+2024-08-27,Ropa,4323.85,1,1,Transferencia,Puebla
+2024-12-20,Juguetes,401.25,0,1,Transferencia,Monterrey
+2025-02-10,Juguetes,859.98,1,4,Efectivo,Mérida
+2024-12-26,Ropa,4123.73,0,1,Tarjeta de débito,Mérida
+2025-05-02,Juguetes,2438.96,0,5,Tarjeta de débito,Guadalajara
+2024-10-20,Hogar,4109.92,1,2,Transferencia,Mérida
+2024-11-06,Electrónica,595.87,1,5,Efectivo,Cancún
+2025-05-16,Ropa,2395.85,1,3,Tarjeta de débito,CDMX
+2025-06-04,Ropa,4354.16,1,2,Efectivo,Mérida
+2024-12-04,Hogar,4310.99,1,5,Tarjeta de crédito,Puebla
+2025-05-04,Juguetes,4743.19,0,2,PayPal,Monterrey
+2024-08-22,Deportes,4076.77,1,2,Tarjeta de débito,Monterrey
+2025-05-11,Juguetes,4346.72,0,5,Tarjeta de crédito,Puebla
+2025-02-21,Ropa,3624.52,0,3,Tarjeta de débito,Cancún
+2024-12-29,Ropa,3824.33,0,1,Tarjeta de crédito,CDMX
+2025-03-08,Hogar,4998.65,0,1,Tarjeta de crédito,Guadalajara
+2025-08-11,Electrónica,833.54,0,3,Transferencia,Puebla
+2024-11-19,Deportes,1371.34,0,2,Tarjeta de crédito,Guadalajara
+2025-01-10,Electrónica,590.79,0,1,Tarjeta de débito,CDMX
+2024-12-18,Deportes,4494.82,0,1,Efectivo,Monterrey
+2025-05-20,Deportes,201.83,1,3,Tarjeta de débito,CDMX
+2025-01-17,Deportes,1265.74,1,2,Efectivo,Cancún
+2025-02-14,Juguetes,1998.94,0,2,PayPal,Cancún
+2024-11-29,Juguetes,1466.11,0,4,PayPal,Guadalajara
+2024-09-21,Juguetes,473.7,0,3,Tarjeta de débito,Guadalajara
+2025-03-03,Hogar,258.31,1,3,Tarjeta de débito,Monterrey
+2025-06-12,Ropa,2180.55,1,2,PayPal,Mérida
+2024-09-15,Electrónica,2718.17,1,5,Tarjeta de crédito,CDMX
+2025-01-15,Deportes,4555.17,1,1,Efectivo,Puebla
+2024-10-10,Hogar,3268.66,0,4,Tarjeta de débito,Puebla
+2024-08-23,Ropa,3908.61,1,1,Transferencia,Monterrey
+2025-03-15,Electrónica,3829.86,1,2,Tarjeta de débito,Cancún
+2024-12-03,Electrónica,106.13,0,2,Transferencia,Guadalajara
+2024-12-11,Deportes,3669.45,0,3,Transferencia,CDMX
+2025-07-01,Electrónica,4331.83,1,5,Efectivo,Guadalajara
+2024-12-11,Juguetes,1570.88,1,1,PayPal,Guadalajara
+2025-03-27,Juguetes,1383.0,0,4,Transferencia,Mérida
+2025-07-09,Ropa,402.01,1,2,Tarjeta de débito,Monterrey
+2025-02-20,Juguetes,2958.49,0,5,PayPal,Guadalajara
+2025-01-16,Juguetes,2382.29,1,5,Tarjeta de débito,Guadalajara
+2025-02-07,Deportes,4809.82,0,1,Tarjeta de crédito,Cancún
+2025-05-09,Electrónica,4355.38,0,5,Efectivo,Mérida
+2024-12-05,Juguetes,3329.24,1,5,Tarjeta de crédito,Guadalajara
+2025-08-06,Electrónica,342.88,1,3,Tarjeta de crédito,Cancún
+2025-01-05,Ropa,3547.27,1,1,Tarjeta de débito,Cancún
+2025-06-06,Juguetes,3331.64,1,3,Tarjeta de crédito,Cancún
+2025-05-27,Electrónica,402.51,0,1,Efectivo,Cancún
+2025-07-08,Ropa,935.53,0,2,Efectivo,Puebla
+2025-04-09,Electrónica,4751.63,0,4,Tarjeta de crédito,CDMX
+2025-03-27,Hogar,141.6,1,2,Transferencia,Monterrey
+2025-07-05,Ropa,1793.16,0,2,Tarjeta de crédito,Guadalajara
+2025-06-24,Deportes,2633.37,1,5,Efectivo,Guadalajara
+2025-01-11,Deportes,2939.41,0,1,Tarjeta de crédito,Mérida
+2025-03-24,Deportes,4032.56,0,5,PayPal,Mérida
+2025-03-01,Electrónica,3100.83,0,2,Tarjeta de débito,Monterrey
+2024-11-04,Juguetes,1579.06,1,2,PayPal,Mérida
+2025-07-20,Hogar,3502.5,0,3,Efectivo,Puebla
+2024-09-22,Deportes,1519.11,1,1,Tarjeta de crédito,Mérida
+2024-09-12,Juguetes,143.82,1,4,PayPal,CDMX
+2024-10-14,Deportes,290.57,0,2,Transferencia,Guadalajara
+2025-07-03,Deportes,4762.71,0,5,Tarjeta de crédito,Puebla
+2025-07-18,Deportes,4216.89,0,1,Transferencia,Mérida
+2024-10-05,Juguetes,102.46,1,2,Transferencia,Monterrey
+2025-01-02,Deportes,1686.68,0,2,Efectivo,Guadalajara
+2025-03-29,Hogar,940.24,0,2,Tarjeta de débito,Cancún
+2024-11-26,Deportes,1391.87,0,3,Transferencia,Mérida
+2025-04-30,Juguetes,4404.16,0,1,Tarjeta de débito,Guadalajara
+2025-06-27,Deportes,3881.17,0,2,Efectivo,Cancún
+2025-03-31,Ropa,550.24,1,3,Efectivo,CDMX
+2024-11-02,Ropa,2139.04,1,2,PayPal,Guadalajara
+2025-02-11,Hogar,1704.92,0,4,Efectivo,Puebla
+2025-05-23,Hogar,4921.45,1,4,PayPal,Guadalajara
+2025-08-05,Ropa,2301.23,1,1,PayPal,Guadalajara
+2025-02-28,Electrónica,817.69,1,2,Efectivo,Guadalajara
+2024-11-13,Ropa,2344.25,1,2,Transferencia,Monterrey
+2025-02-27,Electrónica,3088.81,0,2,Tarjeta de débito,Cancún
+2024-09-10,Electrónica,145.17,1,4,Tarjeta de crédito,Mérida
+2024-12-08,Electrónica,1684.0,1,2,Efectivo,CDMX
+2025-05-11,Electrónica,797.42,1,4,PayPal,Puebla
+2024-09-22,Hogar,2865.38,1,3,Tarjeta de débito,Guadalajara
+2025-01-09,Hogar,3481.12,1,1,Tarjeta de crédito,Guadalajara
+2025-04-06,Hogar,2773.27,0,3,Tarjeta de crédito,CDMX
+2024-09-23,Ropa,4757.95,1,3,Transferencia,Monterrey
+2024-10-20,Juguetes,3977.57,0,3,Tarjeta de débito,Puebla
+2025-07-19,Hogar,3299.38,1,3,Transferencia,Cancún
+2025-01-07,Juguetes,1696.77,0,1,Transferencia,Cancún
+2025-01-12,Ropa,2072.0,0,3,Tarjeta de débito,Mérida
+2025-01-04,Ropa,2333.72,1,4,Transferencia,Guadalajara
+2025-01-18,Electrónica,1077.67,0,3,Tarjeta de crédito,Guadalajara
+2025-03-24,Deportes,1244.94,1,1,Transferencia,Cancún
+2025-03-21,Electrónica,4781.52,0,4,PayPal,Mérida
+2024-10-29,Electrónica,3209.37,0,1,Efectivo,CDMX
+2025-01-02,Deportes,3220.71,0,2,Tarjeta de crédito,Puebla
+2024-10-12,Juguetes,303.36,0,5,PayPal,Puebla
+2024-09-20,Electrónica,2626.3,1,4,Tarjeta de crédito,Mérida
+2025-05-10,Juguetes,272.23,1,5,Tarjeta de crédito,Mérida
+2024-09-25,Hogar,3533.94,1,4,Efectivo,Mérida
+2025-07-14,Hogar,2388.18,0,2,Tarjeta de débito,Monterrey
+2025-08-12,Ropa,1154.59,1,2,Transferencia,Guadalajara
+2024-12-02,Electrónica,1362.05,1,1,Transferencia,Cancún
+2024-11-25,Juguetes,4211.66,1,4,PayPal,Guadalajara
+2025-04-27,Juguetes,3477.78,1,3,PayPal,Cancún
+2025-01-24,Hogar,1648.47,1,5,Transferencia,Guadalajara
+2025-05-13,Ropa,650.76,1,1,Efectivo,Monterrey
+2024-08-19,Deportes,837.4,1,4,Tarjeta de crédito,Mérida
+2024-10-21,Ropa,4209.11,0,3,Tarjeta de débito,Cancún
+2025-07-26,Electrónica,3535.14,1,2,Transferencia,CDMX
+2025-06-25,Ropa,4339.64,0,5,Tarjeta de crédito,Cancún
+2025-03-10,Electrónica,144.83,1,2,Transferencia,Guadalajara
+2024-10-10,Hogar,2346.68,1,1,Transferencia,Cancún
+2024-12-29,Juguetes,420.46,0,5,PayPal,Monterrey
+2024-08-18,Juguetes,181.66,0,5,PayPal,Mérida
+2025-01-30,Hogar,639.36,0,3,Tarjeta de débito,Monterrey
+2024-08-24,Hogar,4710.32,0,1,Efectivo,Mérida
+2024-10-08,Juguetes,4771.17,1,1,Tarjeta de crédito,Guadalajara
+2024-10-27,Hogar,2674.45,0,2,Efectivo,Monterrey
+2024-12-27,Juguetes,1183.59,1,5,Efectivo,Mérida
+2024-11-14,Deportes,4237.72,1,2,Efectivo,Mérida
+2025-07-14,Juguetes,1297.85,0,2,Tarjeta de crédito,CDMX
+2025-04-16,Ropa,4518.42,0,3,Efectivo,Monterrey
+2025-06-17,Electrónica,3483.45,1,1,Tarjeta de débito,Cancún
+2024-08-26,Ropa,2379.33,0,1,Tarjeta de crédito,CDMX
+2025-07-13,Ropa,1566.34,1,4,Efectivo,Mérida
+2025-05-23,Juguetes,4335.29,1,3,Transferencia,Monterrey
+2025-03-24,Ropa,2878.09,0,4,PayPal,Puebla
+2025-03-22,Hogar,3907.76,0,2,PayPal,Cancún
+2024-08-29,Electrónica,626.23,1,1,Transferencia,Mérida
+2025-06-25,Ropa,1995.75,0,2,Efectivo,Mérida
+2024-09-24,Ropa,1939.39,1,2,Tarjeta de crédito,Cancún
+2024-11-20,Hogar,883.59,1,5,Efectivo,Puebla
+2025-03-20,Juguetes,2321.49,1,4,Efectivo,Puebla
+2024-09-06,Deportes,4490.19,0,1,Transferencia,Guadalajara
+2025-06-29,Juguetes,209.98,0,4,Tarjeta de débito,Cancún
+2025-05-24,Electrónica,2000.15,0,5,Transferencia,Mérida
+2025-07-18,Deportes,4774.41,1,3,PayPal,Puebla
+2024-08-24,Deportes,3441.36,1,5,Tarjeta de crédito,Monterrey
+2024-12-02,Electrónica,4017.79,0,3,Transferencia,Mérida
+2024-09-03,Deportes,2064.64,0,1,Tarjeta de crédito,Monterrey
+2025-06-21,Electrónica,2301.63,1,5,Tarjeta de débito,Monterrey
+2024-12-31,Hogar,672.54,1,3,Efectivo,Monterrey
+2025-07-13,Juguetes,3586.54,0,2,Transferencia,Cancún
+2025-08-11,Hogar,4184.51,0,5,PayPal,Cancún
+2025-05-02,Juguetes,2581.22,0,4,PayPal,Guadalajara
+2024-11-01,Deportes,447.08,0,1,Efectivo,Guadalajara
+2024-11-13,Hogar,656.77,0,3,Tarjeta de crédito,Cancún
+2025-06-05,Juguetes,351.08,1,2,PayPal,Mérida
+2024-10-18,Juguetes,2924.79,1,2,PayPal,Puebla
+2025-06-25,Electrónica,4088.04,0,4,PayPal,Monterrey
+2024-09-23,Ropa,4633.84,1,2,Transferencia,Guadalajara
+2025-01-02,Ropa,476.41,0,4,Tarjeta de débito,Cancún
+2025-04-04,Deportes,4495.09,1,5,Transferencia,Mérida
+2024-09-24,Ropa,1166.88,1,3,PayPal,Puebla
+2025-01-18,Electrónica,1117.31,0,3,PayPal,Guadalajara
+2024-10-07,Electrónica,4746.25,0,4,Efectivo,Monterrey
+2025-06-24,Ropa,735.2,0,3,Transferencia,CDMX
+2025-04-09,Hogar,2498.51,0,1,Tarjeta de crédito,CDMX
+2025-02-22,Deportes,3417.98,1,4,Tarjeta de débito,Cancún
+2025-03-22,Electrónica,2369.3,0,4,Transferencia,Monterrey
+2024-11-29,Electrónica,2297.03,0,4,Transferencia,Monterrey
+2025-04-22,Hogar,1762.76,0,4,Efectivo,Guadalajara
+2025-03-27,Deportes,4098.73,1,5,Efectivo,Mérida
+2025-06-03,Electrónica,4739.46,1,1,Efectivo,Guadalajara
+2025-03-11,Deportes,659.49,1,1,Efectivo,Cancún
+2024-12-27,Electrónica,3980.42,0,3,Transferencia,Guadalajara
+2025-02-14,Ropa,2812.38,0,4,Tarjeta de crédito,CDMX
+2025-02-25,Deportes,1582.74,1,2,Tarjeta de débito,Monterrey
+2025-03-21,Hogar,4281.91,0,4,Tarjeta de crédito,Cancún
+2024-10-02,Juguetes,1561.68,1,5,Efectivo,Guadalajara
+2024-11-10,Ropa,1566.86,1,5,Tarjeta de crédito,CDMX
+2024-10-22,Electrónica,1337.42,0,1,PayPal,CDMX
+2024-09-13,Juguetes,3432.09,0,5,Tarjeta de crédito,Guadalajara
+2025-07-01,Electrónica,261.57,1,5,Tarjeta de crédito,Monterrey
+2025-07-07,Juguetes,4350.45,0,5,Tarjeta de débito,Mérida
+2024-12-16,Deportes,2718.47,0,3,Transferencia,Mérida
+2025-01-15,Hogar,1897.99,1,3,Tarjeta de crédito,Mérida
+2025-05-21,Ropa,3925.3,0,5,Transferencia,Guadalajara
+2025-01-23,Deportes,2023.56,1,1,Tarjeta de crédito,Monterrey
+2025-06-18,Juguetes,2166.09,0,4,Tarjeta de débito,CDMX
+2025-01-22,Deportes,727.22,0,5,Efectivo,Monterrey
+2025-01-20,Deportes,1928.14,0,3,PayPal,Cancún
+2024-11-15,Hogar,3646.27,0,3,Tarjeta de débito,Mérida
+2024-11-30,Juguetes,2501.73,1,3,Tarjeta de débito,Puebla
+2025-04-05,Deportes,3661.36,1,5,Transferencia,Mérida
+2025-03-25,Electrónica,1014.48,0,3,Efectivo,Cancún
+2024-12-26,Ropa,2899.28,1,3,Tarjeta de débito,Guadalajara
+2024-09-14,Deportes,3691.61,1,4,PayPal,Cancún
+2025-01-07,Electrónica,1873.37,1,3,PayPal,Mérida
+2025-04-18,Deportes,3826.44,0,4,Efectivo,Puebla
+2024-09-07,Ropa,2206.07,0,1,Tarjeta de crédito,Monterrey
+2024-09-13,Electrónica,2725.83,0,2,PayPal,Mérida
+2025-05-18,Ropa,2655.61,1,2,Tarjeta de crédito,Guadalajara
+2024-12-22,Electrónica,3355.52,1,2,Tarjeta de débito,Puebla
+2025-06-15,Juguetes,1665.5,0,4,Transferencia,CDMX
+2024-11-12,Juguetes,3055.29,1,3,Tarjeta de débito,Cancún
+2025-08-08,Ropa,1728.83,0,4,Tarjeta de débito,CDMX
+2025-03-21,Juguetes,4942.03,1,3,Efectivo,Monterrey
+2024-12-19,Juguetes,837.27,1,1,Efectivo,Puebla
+2025-08-02,Deportes,3456.89,0,5,Tarjeta de débito,Cancún
+2025-02-27,Hogar,1173.04,0,3,Efectivo,Puebla
+2025-06-11,Ropa,3704.99,0,4,Transferencia,Mérida
+2025-06-18,Electrónica,3745.55,0,5,Efectivo,Monterrey
+2024-08-31,Ropa,2748.66,1,5,Tarjeta de crédito,Mérida
+2025-08-10,Deportes,3822.76,0,5,Tarjeta de crédito,Mérida
+2024-11-01,Deportes,2963.44,1,4,Transferencia,Cancún
+2024-08-26,Electrónica,108.11,0,3,Efectivo,Cancún
+2025-07-31,Electrónica,477.61,0,3,Transferencia,Monterrey
+2024-10-23,Hogar,857.11,1,1,Tarjeta de débito,Monterrey
+2025-07-03,Hogar,214.74,1,2,PayPal,Puebla
+2025-08-01,Juguetes,3977.72,0,5,Tarjeta de crédito,Puebla
+2024-10-23,Ropa,1203.32,0,5,Efectivo,Mérida
+2025-03-18,Ropa,3248.67,0,3,Efectivo,Monterrey
+2025-06-19,Ropa,4730.68,0,5,Tarjeta de crédito,Mérida
+2025-06-19,Ropa,110.55,0,3,Tarjeta de crédito,Guadalajara
+2025-03-25,Juguetes,1980.18,1,3,Transferencia,Monterrey
+2025-08-06,Deportes,180.64,0,1,Tarjeta de débito,Mérida
+2024-10-15,Electrónica,3645.81,0,1,Tarjeta de débito,Guadalajara
+2025-07-02,Ropa,1436.75,1,2,Tarjeta de débito,Puebla
+2025-04-12,Deportes,4747.07,1,4,Transferencia,Puebla
+2025-05-11,Deportes,3733.66,0,1,Tarjeta de débito,Puebla
+2025-07-16,Hogar,1350.33,0,2,PayPal,Mérida
+2025-07-26,Juguetes,2036.55,1,2,Tarjeta de débito,Mérida
+2025-05-31,Juguetes,2754.57,1,1,PayPal,Cancún
+2024-10-08,Ropa,4380.95,1,4,Tarjeta de crédito,Mérida
+2025-03-07,Electrónica,1404.9,0,2,Tarjeta de crédito,Guadalajara
+2025-02-11,Electrónica,492.71,1,5,Tarjeta de crédito,Mérida
+2025-03-13,Deportes,4366.9,1,5,Tarjeta de débito,CDMX
+2024-12-28,Juguetes,208.35,0,5,PayPal,Monterrey
+2025-03-09,Juguetes,4132.1,0,4,Transferencia,CDMX
+2025-04-10,Ropa,1945.62,1,1,PayPal,Monterrey
+2024-11-13,Hogar,1395.26,1,3,Efectivo,Puebla
+2025-06-21,Hogar,2188.0,1,3,Transferencia,Monterrey
+2025-01-26,Ropa,2467.36,0,2,Transferencia,Guadalajara
+2025-05-28,Juguetes,3692.06,1,2,Transferencia,Mérida
+2024-09-09,Hogar,1788.15,0,5,Tarjeta de débito,Monterrey
+2025-04-12,Hogar,2625.8,0,3,PayPal,Guadalajara
+2025-08-07,Deportes,1040.27,0,2,Transferencia,Monterrey
+2025-05-11,Electrónica,3526.73,1,2,PayPal,Monterrey
+2024-10-30,Deportes,3096.18,1,2,Transferencia,Monterrey
+2025-02-07,Ropa,4240.96,0,3,Transferencia,CDMX
+2025-02-18,Juguetes,3309.15,0,2,PayPal,Mérida
+2025-01-14,Juguetes,1200.03,1,2,Transferencia,Guadalajara
+2025-01-17,Deportes,4488.83,0,1,Efectivo,CDMX
+2024-12-23,Electrónica,1945.25,1,3,Tarjeta de crédito,Puebla
+2025-03-24,Hogar,3539.0,1,4,Tarjeta de débito,CDMX
+2025-07-23,Hogar,1671.09,1,3,Tarjeta de débito,CDMX
+2024-10-01,Hogar,2351.86,0,3,Efectivo,Mérida
+2025-05-01,Deportes,513.99,0,1,Tarjeta de crédito,Mérida
+2025-04-28,Juguetes,1568.38,0,4,Tarjeta de crédito,Puebla
+2024-10-28,Electrónica,2548.44,0,2,PayPal,Guadalajara
+2025-01-28,Juguetes,3302.14,1,2,Transferencia,Monterrey
+2025-04-09,Deportes,2003.44,1,5,PayPal,CDMX
+2025-02-23,Ropa,1009.97,1,5,PayPal,Monterrey
+2025-01-17,Hogar,3867.8,0,5,Tarjeta de débito,Cancún
+2024-12-16,Hogar,4294.41,0,4,Tarjeta de crédito,Cancún
+2025-07-21,Hogar,3752.32,0,3,PayPal,Guadalajara
+2025-02-03,Juguetes,4613.41,1,2,PayPal,Guadalajara
+2025-05-24,Electrónica,3208.42,1,4,Efectivo,Guadalajara
+2024-10-11,Juguetes,3053.35,0,4,Efectivo,Monterrey
+2024-10-10,Electrónica,4853.93,0,1,Tarjeta de débito,Puebla
+2025-04-23,Hogar,1387.11,0,2,Tarjeta de débito,Cancún
+2024-12-23,Electrónica,4912.96,0,4,Tarjeta de crédito,Monterrey
+2024-12-28,Deportes,3845.3,0,5,Tarjeta de crédito,Cancún
+2025-05-08,Deportes,3094.02,1,2,Efectivo,Puebla
+2024-09-07,Hogar,544.35,1,3,Tarjeta de crédito,Monterrey
+2025-08-09,Ropa,3643.27,1,2,Efectivo,Monterrey
+2025-03-26,Hogar,2377.88,1,3,Tarjeta de débito,Mérida
+2024-08-22,Hogar,3877.39,1,5,Transferencia,Puebla
+2025-05-13,Electrónica,519.36,1,2,Tarjeta de débito,Cancún
+2025-01-26,Hogar,3856.09,0,4,PayPal,Monterrey
+2025-08-02,Electrónica,4152.74,1,2,Efectivo,Puebla
+2024-11-08,Electrónica,2932.67,0,5,Tarjeta de débito,Cancún
+2025-03-10,Juguetes,2435.67,1,1,PayPal,Puebla
+2024-10-08,Electrónica,2774.86,1,1,Transferencia,CDMX
+2025-07-06,Hogar,4143.63,1,3,Efectivo,Puebla
+2025-06-10,Deportes,790.52,0,4,Transferencia,CDMX
+2025-05-15,Deportes,2531.39,0,4,Tarjeta de débito,Puebla
+2024-09-23,Electrónica,3003.76,1,4,Tarjeta de crédito,Puebla
+2025-06-30,Ropa,1357.12,1,3,Tarjeta de débito,Cancún
+2025-02-13,Electrónica,4703.03,0,2,Efectivo,CDMX
+2025-05-08,Electrónica,4519.26,0,1,Efectivo,Mérida
+2025-07-03,Hogar,3793.44,0,5,Tarjeta de crédito,CDMX
+2024-09-09,Electrónica,3769.11,1,2,Tarjeta de débito,Mérida
+2024-12-08,Deportes,3609.18,0,3,Tarjeta de débito,Mérida
+2024-09-03,Juguetes,850.48,0,3,PayPal,Monterrey
+2024-10-27,Hogar,2252.54,0,3,Transferencia,Mérida
+2024-09-19,Ropa,2929.69,1,4,Tarjeta de débito,Cancún
+2024-08-31,Electrónica,1453.0,0,4,Tarjeta de débito,CDMX
+2024-10-19,Electrónica,3483.22,0,2,Efectivo,CDMX
+2025-04-25,Hogar,2899.6,1,4,PayPal,Guadalajara
+2024-09-28,Deportes,4364.55,0,2,PayPal,Monterrey
+2025-06-20,Electrónica,680.74,1,2,Tarjeta de débito,Cancún
+2025-06-28,Hogar,892.92,0,3,Tarjeta de débito,Guadalajara
+2025-01-15,Ropa,2075.67,1,2,Tarjeta de débito,Guadalajara
+2024-08-23,Hogar,3451.22,0,3,PayPal,Puebla
+2024-09-22,Hogar,1548.27,1,3,PayPal,Mérida
+2025-07-19,Hogar,4795.63,1,1,Transferencia,Cancún
+2024-11-27,Ropa,1781.48,0,2,Efectivo,Guadalajara
+2025-06-15,Electrónica,2188.56,1,3,Tarjeta de débito,CDMX
+2025-06-26,Electrónica,3332.1,1,4,PayPal,Guadalajara
+2025-04-30,Hogar,3127.94,1,2,Efectivo,Puebla
+2025-06-17,Hogar,3884.27,0,4,Efectivo,Cancún
+2025-04-19,Hogar,1176.16,1,3,Efectivo,Cancún
+2025-01-27,Electrónica,1602.9,1,1,PayPal,Monterrey
+2024-10-12,Deportes,2464.24,1,2,Efectivo,Guadalajara
+2024-09-16,Juguetes,4108.37,1,2,Tarjeta de crédito,CDMX
+2024-11-21,Electrónica,4045.51,1,3,Efectivo,Cancún
+2025-03-12,Hogar,3624.8,0,4,Tarjeta de débito,Guadalajara
+2025-07-09,Deportes,4875.5,0,4,Efectivo,CDMX
+2025-01-26,Hogar,3641.57,0,3,PayPal,Puebla
+2025-02-13,Deportes,586.7,0,4,PayPal,Mérida
+2025-01-09,Hogar,4332.58,1,4,Transferencia,Mérida
+2025-06-18,Ropa,3214.91,1,3,Tarjeta de crédito,Cancún
+2024-10-20,Deportes,2524.48,0,5,Tarjeta de crédito,CDMX
+2024-10-06,Juguetes,600.22,0,3,Tarjeta de crédito,Cancún
+2024-10-27,Electrónica,1045.0,1,4,PayPal,Monterrey
+2024-11-12,Ropa,3854.08,1,4,Tarjeta de débito,Puebla
+2025-06-29,Juguetes,642.3,1,4,Tarjeta de débito,CDMX
+2025-08-12,Hogar,4369.87,1,4,Efectivo,Mérida
+2024-11-02,Hogar,637.84,0,4,Tarjeta de débito,Puebla
+2024-12-26,Ropa,4107.78,1,4,Efectivo,Mérida
+2024-10-15,Juguetes,1284.78,1,2,Efectivo,Monterrey
+2025-01-25,Hogar,1184.85,0,3,Tarjeta de débito,Guadalajara
+2024-10-04,Deportes,2510.14,0,5,Tarjeta de débito,Monterrey
+2025-02-24,Juguetes,3033.75,0,1,Tarjeta de débito,Monterrey
+2025-03-07,Deportes,409.82,1,5,PayPal,Monterrey
+2024-10-06,Ropa,4237.17,0,2,Efectivo,Puebla
+2025-02-01,Juguetes,3650.0,0,2,Transferencia,Guadalajara
+2025-01-18,Ropa,3798.18,0,1,Tarjeta de crédito,CDMX
+2025-03-27,Electrónica,3722.98,0,4,PayPal,Guadalajara
+2025-08-04,Hogar,847.07,0,5,Transferencia,Guadalajara
+2024-10-29,Electrónica,4612.12,1,3,Efectivo,Cancún
+2025-06-23,Ropa,2943.63,1,4,Tarjeta de débito,Puebla
+2025-07-27,Juguetes,802.94,0,3,Tarjeta de crédito,CDMX
+2024-09-14,Juguetes,3389.1,1,1,Tarjeta de débito,Puebla
+2024-11-28,Electrónica,321.06,1,1,Tarjeta de crédito,Puebla
+2025-04-21,Juguetes,3222.98,1,1,Transferencia,Guadalajara
+2024-08-29,Ropa,2861.37,1,4,Transferencia,Puebla
+2025-01-07,Ropa,4054.97,1,3,Efectivo,Cancún
+2025-02-13,Electrónica,2060.83,1,1,Transferencia,Puebla
+2025-03-08,Deportes,844.54,0,2,Tarjeta de débito,Puebla
+2025-01-27,Hogar,1447.77,1,5,Transferencia,CDMX
+2024-11-28,Ropa,951.32,0,1,PayPal,Mérida
+2025-06-17,Hogar,1413.53,0,4,PayPal,CDMX
+2024-09-30,Deportes,3351.56,0,2,Transferencia,Cancún
+2025-04-14,Ropa,3876.69,1,3,Tarjeta de crédito,Monterrey
+2025-07-24,Deportes,4774.5,1,5,Transferencia,Monterrey
+2024-11-27,Hogar,2506.64,0,4,Transferencia,CDMX
+2025-04-19,Juguetes,4354.14,1,4,Tarjeta de débito,Monterrey
+2024-09-20,Deportes,2447.75,1,5,Efectivo,Puebla
+2024-11-16,Electrónica,3745.07,1,1,Tarjeta de débito,Monterrey
+2025-01-31,Hogar,365.66,1,5,Tarjeta de débito,Monterrey
+2025-03-01,Hogar,3338.71,0,5,Tarjeta de débito,CDMX
+2025-07-26,Ropa,2403.71,0,1,Efectivo,Cancún
+2024-12-21,Juguetes,4965.28,0,1,PayPal,Mérida
+2025-05-29,Deportes,2935.9,1,1,PayPal,CDMX
+2025-02-15,Hogar,357.15,0,2,Tarjeta de crédito,CDMX
+2025-01-14,Juguetes,1652.26,1,5,Tarjeta de crédito,Mérida
+2025-05-31,Ropa,3378.7,0,4,Tarjeta de crédito,Monterrey
+2024-09-29,Ropa,2110.05,0,5,Transferencia,Monterrey
+2025-01-08,Electrónica,2564.77,0,5,PayPal,CDMX
+2025-06-23,Ropa,2937.45,1,4,PayPal,Mérida
+2024-11-27,Hogar,238.14,1,1,Tarjeta de crédito,Guadalajara
+2025-03-26,Ropa,2467.84,1,4,Tarjeta de débito,Guadalajara
+2024-09-11,Hogar,4623.21,1,3,Transferencia,Mérida
+2025-07-11,Hogar,1858.81,0,2,PayPal,Guadalajara
+2025-07-16,Ropa,3240.19,1,3,Tarjeta de débito,CDMX
+2025-07-29,Ropa,2014.28,0,5,Tarjeta de crédito,CDMX
+2025-06-09,Ropa,3394.34,1,1,Efectivo,Mérida
+2024-10-19,Electrónica,4801.4,0,3,Transferencia,CDMX
+2024-10-17,Electrónica,588.85,0,1,Tarjeta de crédito,CDMX
+2024-09-24,Deportes,1766.37,0,4,Tarjeta de crédito,CDMX
+2025-02-16,Deportes,4799.26,0,1,PayPal,Monterrey
+2025-04-14,Electrónica,3878.44,1,3,Efectivo,Puebla
+2024-09-01,Hogar,3704.07,1,3,Efectivo,Monterrey
+2024-11-05,Ropa,4716.53,0,5,PayPal,CDMX
+2025-04-23,Hogar,2604.03,1,4,Tarjeta de crédito,Puebla
+2025-01-16,Deportes,4002.65,0,5,Tarjeta de débito,Cancún
+2025-06-17,Ropa,1730.6,1,3,PayPal,Cancún
+2025-06-23,Hogar,3255.76,1,2,Tarjeta de crédito,Monterrey
+2024-11-11,Deportes,2298.39,0,2,PayPal,Monterrey
+2025-01-23,Ropa,2038.3,0,3,Tarjeta de débito,Cancún
+2024-12-12,Electrónica,4939.31,0,5,Efectivo,Puebla
+2025-02-02,Ropa,4708.42,1,3,Tarjeta de débito,Cancún
+2024-12-19,Electrónica,2418.77,1,1,Tarjeta de débito,Mérida
+2025-08-04,Deportes,3536.91,0,3,Efectivo,Guadalajara
+2025-08-08,Juguetes,4795.72,1,4,Transferencia,CDMX
+2025-08-16,Juguetes,292.98,0,4,Transferencia,Mérida
+2025-06-20,Deportes,314.57,1,3,PayPal,Mérida
+2025-04-15,Ropa,2077.5,1,1,Transferencia,Mérida
+2025-02-02,Hogar,1010.17,1,1,Efectivo,Guadalajara
+2025-08-14,Ropa,3065.88,0,2,Tarjeta de crédito,Monterrey
+2025-02-23,Juguetes,4751.68,1,2,Efectivo,Guadalajara
+2025-03-04,Deportes,2233.17,0,4,Transferencia,CDMX
+2025-05-07,Deportes,2515.6,1,5,Tarjeta de crédito,Monterrey
+2025-02-20,Hogar,2472.36,1,2,Tarjeta de crédito,Mérida
+2025-01-11,Ropa,2884.98,0,4,Tarjeta de crédito,Guadalajara
+2025-07-12,Electrónica,2634.1,1,2,Tarjeta de débito,Mérida
+2024-11-11,Ropa,1667.02,1,3,Tarjeta de débito,Mérida
+2025-02-11,Deportes,4279.07,1,4,Tarjeta de débito,Puebla
+2024-10-15,Electrónica,3720.63,0,3,PayPal,Cancún
+2025-06-20,Ropa,2512.88,1,5,Tarjeta de débito,Puebla
+2024-08-20,Deportes,4414.16,0,1,Efectivo,Puebla
+2025-07-14,Juguetes,4981.05,1,5,Transferencia,Guadalajara
+2025-04-15,Hogar,3983.73,1,3,Efectivo,Guadalajara
+2025-06-26,Hogar,2283.81,0,1,Tarjeta de crédito,Puebla
+2024-09-30,Hogar,988.93,1,1,Tarjeta de crédito,CDMX
+2025-01-07,Juguetes,1938.56,1,1,Tarjeta de crédito,Puebla
+2025-04-24,Deportes,2499.62,0,2,Tarjeta de débito,Mérida
+2025-03-14,Deportes,4631.83,0,1,Tarjeta de crédito,Cancún
+2024-12-26,Electrónica,979.09,0,2,Transferencia,Monterrey
+2025-01-23,Electrónica,4725.01,1,5,Efectivo,Mérida
+2025-06-08,Deportes,531.03,0,2,PayPal,Monterrey
+2025-05-02,Ropa,1379.49,0,5,Transferencia,Cancún
+2025-06-19,Ropa,4454.76,1,5,Tarjeta de crédito,Puebla
+2024-09-06,Juguetes,1618.91,1,5,Tarjeta de crédito,Puebla
+2024-10-14,Juguetes,814.09,0,2,Efectivo,Monterrey
+2024-09-23,Hogar,1754.62,0,1,Efectivo,Puebla
+2025-07-28,Ropa,3759.85,1,5,PayPal,Monterrey
+2024-09-03,Juguetes,1424.66,1,2,Efectivo,Cancún
+2025-04-23,Juguetes,4888.51,1,4,Transferencia,Mérida
+2025-06-22,Hogar,1586.69,1,3,PayPal,Cancún
+2024-08-25,Ropa,2212.59,1,3,Efectivo,Puebla
+2025-08-03,Deportes,4424.42,1,3,Tarjeta de crédito,CDMX
+2025-04-26,Deportes,3057.94,1,4,Tarjeta de crédito,Mérida
+2024-08-25,Electrónica,2572.36,1,5,Tarjeta de crédito,Guadalajara
+2025-01-01,Electrónica,1462.37,0,4,PayPal,Cancún
+2025-02-04,Ropa,3920.66,1,1,Tarjeta de débito,Mérida
+2025-07-01,Deportes,1357.51,1,2,Tarjeta de débito,Monterrey
+2025-04-19,Electrónica,1359.2,1,2,Transferencia,Monterrey
+2025-03-08,Hogar,3312.55,1,1,Transferencia,Mérida
+2025-02-21,Electrónica,1142.75,1,4,Tarjeta de crédito,Monterrey
+2025-01-07,Hogar,362.72,0,1,Tarjeta de crédito,Cancún
+2025-07-04,Deportes,1199.82,0,4,PayPal,Monterrey
+2025-05-26,Electrónica,4767.03,0,4,PayPal,Puebla
+2025-01-29,Ropa,1473.11,0,2,Transferencia,Monterrey
+2024-09-02,Deportes,4909.46,0,1,PayPal,Mérida
+2025-06-06,Ropa,283.77,0,2,Tarjeta de crédito,Puebla
+2025-06-17,Ropa,3682.91,0,2,Tarjeta de crédito,CDMX
+2025-05-16,Juguetes,4343.31,1,3,Tarjeta de débito,Mérida
+2025-02-22,Electrónica,1588.72,0,2,Efectivo,Monterrey
+2025-08-15,Deportes,4355.34,0,2,Transferencia,Puebla
+2024-09-23,Deportes,3276.55,0,5,Tarjeta de débito,Puebla
+2025-07-05,Hogar,2242.41,0,5,PayPal,Guadalajara
+2025-06-28,Juguetes,3728.65,0,2,Efectivo,Puebla
+2024-09-22,Juguetes,2762.84,0,3,Tarjeta de crédito,Monterrey
+2025-07-31,Deportes,256.39,0,5,Efectivo,CDMX
+2025-07-30,Juguetes,3170.4,0,4,Transferencia,Monterrey
+2025-06-19,Electrónica,4868.86,0,1,Transferencia,Cancún
+2024-09-14,Juguetes,1974.63,1,3,Tarjeta de débito,Mérida
+2024-09-07,Electrónica,333.75,0,3,PayPal,Monterrey
+2024-12-16,Electrónica,3891.12,0,5,Transferencia,Guadalajara
+2024-12-21,Juguetes,2918.78,1,3,PayPal,Mérida
+2025-05-07,Juguetes,2553.63,1,1,Tarjeta de crédito,Monterrey
+2025-08-01,Deportes,3404.74,1,2,PayPal,Guadalajara
+2025-04-03,Hogar,3539.19,0,2,Efectivo,Monterrey
+2024-09-17,Ropa,376.85,1,2,Tarjeta de crédito,Monterrey
+2025-02-26,Juguetes,2812.26,1,1,Tarjeta de crédito,Guadalajara
+2024-08-18,Deportes,4641.77,0,5,Transferencia,Guadalajara
+2025-02-21,Juguetes,4066.33,1,4,PayPal,Cancún
+2024-10-05,Deportes,2947.41,1,1,Transferencia,Monterrey
+2024-09-17,Electrónica,3290.53,0,2,PayPal,CDMX
+2024-09-24,Ropa,3973.21,0,4,PayPal,Cancún
+2025-01-06,Juguetes,3057.1,0,5,Tarjeta de débito,Monterrey
+2025-04-02,Deportes,661.34,1,4,Tarjeta de débito,Cancún
+2025-04-28,Deportes,3963.03,1,5,Tarjeta de débito,CDMX
+2025-05-07,Electrónica,2607.04,1,5,Efectivo,Puebla
+2024-09-24,Electrónica,3550.43,1,1,Transferencia,Puebla
+2024-08-24,Ropa,3497.17,1,3,Tarjeta de crédito,Mérida
+2025-08-02,Ropa,2682.37,1,1,Efectivo,Monterrey
+2024-09-26,Deportes,2945.34,1,3,Tarjeta de crédito,CDMX
+2024-08-31,Electrónica,3247.74,1,3,PayPal,Guadalajara
+2025-07-05,Juguetes,1897.31,0,3,Transferencia,Guadalajara
+2024-12-28,Juguetes,4857.2,0,1,PayPal,Guadalajara
+2024-11-20,Hogar,1181.34,1,2,Tarjeta de crédito,Guadalajara
+2024-09-15,Juguetes,2746.82,1,4,PayPal,Monterrey
+2024-08-30,Ropa,1886.27,0,2,Tarjeta de débito,Monterrey
+2024-11-13,Deportes,2549.68,1,2,Tarjeta de crédito,Monterrey
+2025-03-20,Hogar,4820.67,0,4,Transferencia,Monterrey
+2024-10-04,Electrónica,2647.95,1,1,Efectivo,Guadalajara
+2024-09-25,Ropa,3207.21,1,4,PayPal,Monterrey
+2024-08-24,Deportes,1155.4,1,4,Tarjeta de débito,CDMX
+2025-01-10,Electrónica,1840.51,1,2,Transferencia,Mérida
+2024-08-26,Deportes,2816.52,0,1,Tarjeta de débito,Mérida
+2025-03-19,Ropa,489.33,1,4,Tarjeta de débito,Mérida
+2025-04-28,Ropa,1235.84,1,1,Tarjeta de crédito,Cancún
+2025-08-09,Hogar,4427.6,0,2,Transferencia,Guadalajara
+2025-02-05,Hogar,1697.77,1,1,Tarjeta de crédito,Monterrey
+2024-10-21,Ropa,2426.29,0,2,Transferencia,CDMX
+2024-08-26,Ropa,3731.85,0,1,PayPal,Cancún
+2025-03-26,Deportes,1047.77,1,1,Efectivo,Mérida
+2024-09-10,Deportes,831.32,0,3,Tarjeta de crédito,Puebla
+2025-02-02,Electrónica,194.76,1,4,Tarjeta de crédito,CDMX
+2024-11-19,Ropa,1870.21,0,3,Tarjeta de débito,Puebla
+2025-02-07,Deportes,2922.7,0,1,Efectivo,Monterrey
+2024-09-18,Electrónica,744.41,0,3,Tarjeta de débito,CDMX
+2025-04-19,Juguetes,4452.27,1,4,Transferencia,Guadalajara
+2024-11-24,Electrónica,2266.9,1,2,Tarjeta de crédito,Cancún
+2025-01-21,Juguetes,3318.51,0,2,Transferencia,CDMX
+2025-03-12,Hogar,3112.17,0,5,Transferencia,Guadalajara
+2025-07-20,Deportes,3311.71,0,2,Tarjeta de débito,Mérida
+2025-01-04,Hogar,2433.39,0,1,Tarjeta de crédito,Monterrey
+2024-10-08,Electrónica,4291.5,0,4,PayPal,Monterrey
+2024-09-30,Juguetes,2591.67,1,2,Tarjeta de débito,Cancún
+2025-05-16,Juguetes,3487.01,1,4,Tarjeta de débito,Puebla
+2025-02-16,Hogar,2715.74,0,3,Transferencia,Puebla
+2024-08-18,Hogar,2529.21,0,4,Tarjeta de débito,Mérida
+2025-07-19,Deportes,238.31,1,3,Tarjeta de débito,Mérida
+2024-08-29,Deportes,4681.6,0,1,Tarjeta de débito,Cancún
+2024-12-12,Electrónica,4049.7,0,5,PayPal,Guadalajara
+2024-09-28,Deportes,4498.1,1,4,Tarjeta de crédito,Cancún
+2024-08-19,Juguetes,2515.3,1,4,Tarjeta de crédito,CDMX
+2025-07-30,Juguetes,3139.46,0,5,Tarjeta de crédito,Puebla
+2025-07-12,Ropa,1965.28,0,3,Tarjeta de crédito,CDMX
+2024-09-15,Electrónica,1822.05,0,5,Transferencia,Monterrey
+2024-11-02,Electrónica,2465.57,1,4,Tarjeta de débito,Cancún
+2025-04-23,Ropa,1260.33,1,5,Tarjeta de débito,Cancún
+2024-11-02,Hogar,3499.65,1,5,Transferencia,CDMX
+2025-06-03,Juguetes,4610.88,0,3,Tarjeta de crédito,Monterrey
+2025-02-15,Ropa,828.19,0,5,Tarjeta de crédito,Cancún
+2024-11-01,Juguetes,4528.96,1,4,Tarjeta de crédito,Puebla
+2025-08-08,Ropa,4351.07,1,5,Tarjeta de crédito,Cancún
+2024-12-06,Juguetes,1764.13,1,1,Tarjeta de débito,Mérida
+2025-01-23,Juguetes,875.25,1,3,Tarjeta de débito,Cancún
+2025-08-10,Ropa,1271.44,1,5,PayPal,Monterrey
+2024-09-25,Electrónica,4691.95,0,2,Efectivo,Mérida
+2025-05-03,Electrónica,4316.48,0,3,Efectivo,Cancún
+2025-05-28,Deportes,4849.05,0,2,Transferencia,Cancún
+2024-12-21,Deportes,4495.57,0,1,Transferencia,Puebla
+2025-03-30,Hogar,3686.69,0,3,Tarjeta de crédito,Guadalajara
+2025-08-18,Electrónica,4382.39,1,1,Efectivo,Mérida
+2024-10-04,Electrónica,2944.44,1,1,Efectivo,Guadalajara
+2025-03-18,Juguetes,3487.45,0,3,Transferencia,Mérida
+2024-12-16,Deportes,1639.26,1,5,Tarjeta de crédito,Cancún
+2024-12-16,Deportes,3800.32,0,2,Efectivo,Monterrey
+2025-03-07,Hogar,4064.49,0,2,Tarjeta de débito,Guadalajara
+2024-11-30,Electrónica,2644.27,0,1,Tarjeta de crédito,Cancún
+2025-03-23,Ropa,4123.86,1,2,Tarjeta de crédito,Guadalajara
+2025-06-17,Hogar,1727.44,0,2,PayPal,CDMX
+2024-12-23,Deportes,2505.37,0,2,Transferencia,Cancún
+2025-06-03,Juguetes,669.59,1,3,Tarjeta de débito,Mérida
+2024-12-02,Ropa,4033.38,0,5,Tarjeta de crédito,Cancún
+2025-03-26,Electrónica,3470.56,0,5,PayPal,Monterrey
+2024-09-18,Juguetes,2903.02,1,4,Transferencia,CDMX
+2024-12-06,Ropa,1333.94,0,3,Tarjeta de crédito,CDMX
+2025-06-06,Juguetes,4713.89,1,1,Transferencia,CDMX
+2025-03-14,Hogar,2732.96,1,5,Transferencia,CDMX
+2025-06-03,Hogar,1418.99,1,2,PayPal,Monterrey
+2025-04-19,Electrónica,3104.02,1,3,Efectivo,CDMX
+2025-03-16,Juguetes,4437.66,0,5,PayPal,Guadalajara
+2025-02-13,Hogar,2200.67,0,5,PayPal,Cancún
+2025-01-29,Deportes,898.54,1,1,Transferencia,Monterrey
+2024-08-29,Hogar,1782.25,0,2,Transferencia,Guadalajara
+2025-08-07,Ropa,2670.79,0,3,PayPal,Monterrey
+2024-10-16,Deportes,4724.31,1,2,PayPal,Puebla
+2025-04-04,Electrónica,3065.61,1,2,PayPal,CDMX
+2024-11-23,Juguetes,3411.74,0,2,Tarjeta de débito,Cancún
+2024-09-18,Juguetes,4264.24,0,4,Tarjeta de débito,Cancún
+2024-11-26,Deportes,4464.06,1,3,PayPal,Monterrey
+2024-09-16,Electrónica,579.05,0,2,PayPal,Cancún
+2025-06-20,Electrónica,4783.73,1,1,Tarjeta de crédito,Mérida
+2025-07-14,Deportes,4218.86,0,1,Transferencia,CDMX
+2025-01-22,Hogar,3262.03,1,1,Transferencia,Monterrey
+2024-10-06,Juguetes,4212.87,1,2,Transferencia,Guadalajara
+2025-06-24,Deportes,3205.11,0,2,Transferencia,Monterrey
+2025-01-11,Electrónica,4261.4,1,4,Efectivo,Mérida
+2025-07-13,Deportes,1561.67,0,3,Efectivo,Mérida
+2024-11-03,Juguetes,4521.74,0,3,Tarjeta de débito,CDMX
+2024-10-16,Hogar,173.41,1,1,Transferencia,Puebla
+2024-09-04,Juguetes,2213.19,1,5,Tarjeta de crédito,Cancún
+2024-10-23,Deportes,3607.56,0,2,Tarjeta de crédito,Monterrey
+2025-03-26,Deportes,3025.74,0,3,Tarjeta de débito,CDMX
+2025-02-13,Ropa,376.18,1,2,Tarjeta de crédito,Monterrey
+2024-11-30,Electrónica,1601.95,0,5,Tarjeta de crédito,Puebla
+2025-06-27,Juguetes,4580.19,1,4,Efectivo,Cancún
+2024-11-30,Deportes,1266.96,1,2,PayPal,Guadalajara
+2025-05-18,Juguetes,1296.47,0,3,Tarjeta de crédito,CDMX
+2025-01-25,Deportes,249.88,0,3,PayPal,Cancún
+2024-08-29,Hogar,3875.84,0,4,Tarjeta de débito,Guadalajara
+2024-10-27,Juguetes,3468.94,1,1,Tarjeta de débito,Monterrey
+2025-01-16,Electrónica,2855.8,0,4,Tarjeta de crédito,Guadalajara
+2025-01-29,Deportes,1375.18,1,4,Efectivo,Guadalajara
+2024-09-23,Deportes,4082.75,1,3,Transferencia,CDMX
+2025-01-18,Ropa,1912.28,1,1,Transferencia,Monterrey
+2025-07-04,Juguetes,1212.02,0,4,Transferencia,Mérida
+2025-02-08,Deportes,4851.65,0,2,PayPal,Mérida
+2025-02-28,Ropa,2538.69,0,5,PayPal,Guadalajara
+2024-10-21,Juguetes,3360.28,1,1,Transferencia,Puebla
+2025-07-10,Ropa,4202.04,0,4,PayPal,Guadalajara
+2024-12-02,Ropa,1536.48,0,5,Efectivo,Puebla
+2024-09-03,Hogar,1833.44,1,1,Tarjeta de débito,Cancún
+2024-09-26,Deportes,4103.19,1,2,Efectivo,CDMX
+2025-02-17,Ropa,2630.03,0,1,Transferencia,Guadalajara
+2024-12-01,Electrónica,1029.47,1,4,Tarjeta de crédito,Puebla
+2024-12-21,Deportes,3917.95,1,5,Efectivo,CDMX
+2025-03-07,Deportes,3539.39,0,2,Efectivo,Puebla
